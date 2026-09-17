@@ -1,6 +1,3 @@
-
-## 1. Overview
-
 BetterCommands is a Lua library for SM64 Coop DX that replaces the vanilla `hook_chat_command` with a declarative API. Commands declare their arguments as data; the library handles parsing, validation, error reporting, and provides ready-to-use values in the command callback.
 
 The library is distributed as a single file (`better-commands.lua`) and is loaded via `require`.
